@@ -1,2 +1,2 @@
 # scraperhub
-Web Scraping voltado para o Varejo de Farmácias.
+WebScraping voltado para o Varejo de Farmácias.
